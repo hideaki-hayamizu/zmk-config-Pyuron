@@ -40,28 +40,28 @@
         td_q: tap_dance_q {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <220>;
             bindings = <&kp ESC>, <&kp Q>;
         };
 
         td_1: tap_dance_1 {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <220>;
             bindings = <&kp ESC>, <&kp N1>;
         };
 
         td_p: tap_dance_p {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <220>;
             bindings = <&kp BSPC>, <&kp P>;
         };
 
         td_0: tap_dance_0 {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-            tapping-term-ms = <180>;
+            tapping-term-ms = <220>;
             bindings = <&kp DEL>, <&kp N0>;
         };
     };
